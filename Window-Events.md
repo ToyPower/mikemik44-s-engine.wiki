@@ -1,4 +1,4 @@
-Here is a list of all the window events and what params they have
+``Here is a list of all the window events and what params they have
 
 windowResize:
     window - The window of the application
@@ -52,4 +52,4 @@ windowMouseScroll:
 windowMouseMove:
    window - the window of the application
    x - The x position of the mouse
-   y - the y position of the mouse
+   y - the y position of the mouse```
