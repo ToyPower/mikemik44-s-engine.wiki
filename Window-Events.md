@@ -35,21 +35,21 @@ Here is a list of all the window events and what params they have`
 *     mod - the modification of the key
 
 **windowButtonPress:**
-*    window - the window of the application
-*    button - the button pressed
-*    mod - the modification of the button
+*     window - the window of the application
+*     button - the button pressed
+*     mod - the modification of the button
 
 **windowButtonRelease:**
-*    window - the window of the application
-*    button - the button pressed
-*    mod - the modification of the button
+*     window - the window of the application
+*     button - the button pressed
+*     mod - the modification of the button
 
 **windowMouseScroll:**
-*    window - the window of the application
-*    xoff - the offset of the scroll in x direction
-*    yoff - the offset of the scroll in y direction
+*     window - the window of the application
+*     xoff - the offset of the scroll in x direction
+*     yoff - the offset of the scroll in y direction
 
 **windowMouseMove:**
-*    window - the window of the application
-*    x - The x position of the mouse
-*    y - the y position of the mouse
+*     window - the window of the application
+*     x - The x position of the mouse
+*     y - the y position of the mouse
